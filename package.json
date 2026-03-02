@@ -1,0 +1,25 @@
+{
+  "name": "omnifocus-mcp",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "MCP server for OmniFocus 4 automation",
+  "bin": {
+    "omnifocus-mcp": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "start": "node dist/index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.26.0",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.8.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
